@@ -310,6 +310,7 @@ async function checkLatestRunTime() {
             let greeting = getRandomString(greetings);
             try {
                 const utterance = new SpeechSynthesisUtterance(`${greeting}, Check Run My Jobs`);
+                utterance.volume = 0.75;
                 window.speechSynthesis.speak(utterance);
             } catch (e) {
                 console.error("Speech synthesis failed:", e);
